@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Michael Olawoye | Data Analyst</title>
+  <meta name="description" content="Data analyst portfolio: Power BI dashboards for retail sales, restaurant operations and project reporting, with the questions behind each one and what they found.">
+  <meta name="theme-color" content="#F4F6FA">
+  <meta property="og:title" content="Michael Olawoye | Data Analyst">
+  <meta property="og:description" content="Power BI dashboards for retail sales, restaurant operations and project reporting.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Set the theme before first paint so the page never flashes the wrong colors -->
+  <script>
+    (function () {
+      var theme = "light";
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "dark" || saved === "light") theme = saved;
+        else if (window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+      } catch (e) {}
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Michael Olawoye, home"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="30" width="14" height="28" rx="3" fill="#118dff"/><rect x="25" y="8" width="14" height="50" rx="3" fill="#f0642c"/><rect x="44" y="20" width="14" height="38" rx="3" fill="#7a2bb8"/></svg>Michael Olawoye</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch to dark theme">
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>I build Power BI dashboards that answer the question a manager is actually asking.</h1>
+          <p class="lead">I'm a data analyst with hands-on projects in retail sales, restaurant operations and project portfolio reporting. Each one below goes from raw data to a dashboard someone can act on.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#work">See the dashboards</a>
+            <a class="btn btn-secondary" href="mailto:eniola.olawoyemichael2@gmail.com">Email me</a>
+          </div>
+        </div>
+
+        <figure class="panel" aria-labelledby="chartTitle">
+          <figcaption class="panel-head">
+            <span class="panel-title" id="chartTitle">When people order pizza</span>
+            <span class="panel-sub">Pizzas sold by hour of day, 2015</span>
+          </figcaption>
+          <p class="readout" id="chartReadout" aria-live="polite"></p>
+          <div class="plot" id="hourChart">
+            <noscript><p class="muted">The busiest hour is 12pm, with 6,776 pizzas sold.</p></noscript>
+          </div>
+          <p class="panel-note"><strong>Four hours produce 48% of all pizzas sold:</strong> lunch from 12 to 2pm and the evening rush from 5 to 7pm. <span class="key key-lunch"></span>Orange is the lunch rush and <span class="key key-eve"></span>purple the evening rush. Source: my <a href="#pizza">pizza sales project</a>.</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work" aria-labelledby="workTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="workTitle">Selected dashboards</h2>
+          <p>Three Power BI projects. Select any dashboard to see it full size.</p>
+        </div>
+
+        <!-- Project: Pizza -->
+        <article class="project p-pizza" id="pizza">
+          <div class="project-media">
+            <button class="media-btn" type="button" data-title="Pizza sales dashboard">
+              <img src="assets/img/pizza-sales-dashboard.webp" width="1166" height="695" loading="lazy"
+                   alt="Pizza sales dashboard with four charts: orders by day of the week, highest order month of the year, best selling hours, and best selling pizzas.">
+              <span class="media-hint">View full size</span>
+            </button>
+          </div>
+          <div class="project-body">
+            <p class="chip">Restaurant operations</p><h3>Pizza sales: when and what customers order</h3>
+            <p class="project-summary">A dashboard of one restaurant's 2015 orders, built to support staffing and menu decisions.</p>
+            <dl class="facts">
+              <div><dt>Revenue</dt><dd>$817.9K</dd></div>
+              <div><dt>Orders</dt><dd>21,350</dd></div>
+              <div><dt>Average order</dt><dd>$38.31</dd></div>
+            </dl>
+            <h4>What it shows</h4>
+            <ul class="findings">
+              <li>Friday is the busiest day of the week and Sunday the quietest.</li>
+              <li>12pm to 1pm is the single busiest hour, with a second rush from 5pm to 7pm.</li>
+              <li>July is the strongest month, and the Big Meat (small) is the best-selling pizza.</li>
+            </ul>
+            <h4>How I built it</h4>
+            <p>I prepared the order data in Excel, adding day-of-week, month and hourly bucket fields, then modelled and visualised it in Power BI.</p>
+            <p class="project-links">
+              <span class="tools">Excel, Power BI</span>
+            </p>
+          </div>
+        </article>
+
+        <!-- Project: Paragon -->
+        <article class="project p-paragon" id="paragon">
+          <div class="project-media">
+            <button class="media-btn" type="button" data-title="Project management dashboard">
+              <img src="assets/img/project-management-dashboard.webp" width="1163" height="652" loading="lazy"
+                   alt="Paragon project management dashboard with KPI cards for benefit and cost, status gauges for 99 projects, charts of benefit by region, complexity and phase, cost by project manager, a monthly trend, and a department filter.">
+              <span class="media-hint">View full size</span>
+            </button>
+          </div>
+          <div class="project-body">
+            <p class="chip">Project reporting</p><h3>Project portfolio: benefit versus cost</h3>
+            <p class="project-summary">An executive view of 99 projects: what they cost, what they return, and how many are actually finishing.</p>
+            <dl class="facts">
+              <div><dt>Total benefit</dt><dd>$874M</dd></div>
+              <div><dt>Total cost</dt><dd>$411.5M</dd></div>
+              <div><dt>Projects tracked</dt><dd>99</dd></div>
+            </dl>
+            <h4>What it shows</h4>
+            <ul class="findings">
+              <li>Benefit is about 2.1 times cost, yet only 30% of projects are completed. 27% were cancelled, 25% are in progress and 17% are on hold.</li>
+              <li>The North region delivers the largest share of benefit (34%), and high-complexity projects return the most at $352M.</li>
+              <li>A department filter lets managers narrow the view to Admin &amp; BI, eCommerce, Sales and Marketing, Supply Chain or Warehouse.</li>
+            </ul>
+            <h4>How I built it</h4>
+            <p>I combined financial KPI cards, status gauges, breakdowns by region, complexity and phase, and a monthly benefit-versus-cost trend into a single page.</p>
+            <p class="project-links">
+              <span class="tools">Power BI</span>
+            </p>
+          </div>
+        </article>
+
+        <!-- Project: Adidas -->
+        <article class="project p-adidas" id="adidas">
+          <div class="project-media">
+            <button class="media-btn" type="button" data-title="Adidas sales dashboard">
+              <img src="assets/img/adidas-sales-dashboard.webp" width="1323" height="742" loading="lazy"
+                   alt="Adidas sales dashboard with KPI cards for revenue, profit, products and quantity sold, and charts of sales by region, product, state, month, sales method and retailer.">
+              <span class="media-hint">View full size</span>
+            </button>
+          </div>
+          <div class="project-body">
+            <p class="chip">Retail sales</p><h3>Adidas sales: where revenue and profit come from</h3>
+            <p class="project-summary">A US sales dashboard that compares regions, states, retailers and sales channels.</p>
+            <dl class="facts">
+              <div><dt>Revenue</dt><dd>$120.17M</dd></div>
+              <div><dt>Profit</dt><dd>$47.22M</dd></div>
+              <div><dt>Units sold</dt><dd>2M</dd></div>
+            </dl>
+            <h4>What it shows</h4>
+            <ul class="findings">
+              <li>The West leads every other region in both sales and profit, and New York is the top state.</li>
+              <li>Online is the biggest sales method at 38% of units, ahead of outlet (34%) and in-store (28%).</li>
+              <li>West Gear and Foot Locker sell the most units among retailers.</li>
+            </ul>
+            <h4>How I built it</h4>
+            <p>I put revenue, profit and volume side by side, so the profit margin of about 39% is visible next to each region, product and month.</p>
+            <p class="project-links">
+              <span class="tools">Power BI</span>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TOOLKIT -->
+    <section class="section section-alt" id="toolkit" aria-labelledby="toolkitTitle">
+      <div class="wrap toolkit">
+        <div class="section-head">
+          <h2 id="toolkitTitle">Toolkit</h2>
+          <p>The tools I use, and what I use them for.</p>
+        </div>
+        <dl class="toolkit-list">
+          <div>
+            <dt>Power BI</dt>
+            <dd>Data models, KPI cards, charts, gauges and filters, shared as .pbix reports.</dd>
+          </div>
+          <div>
+            <dt>Excel</dt>
+            <dd>Cleaning raw data and building the fields a dashboard needs, such as day, month and hour buckets.</dd>
+          </div>
+          <div>
+            <dt>Dashboard design</dt>
+            <dd>Picking the right measure, chart and filter so a non-technical reader gets the answer in seconds.</dd>
+          </div>
+          <div>
+            <dt>Data storytelling</dt>
+            <dd>Turning a chart into a finding, and a finding into a recommendation someone can act on.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="aboutTitle">
+      <div class="wrap about">
+        <h2 id="aboutTitle">About</h2>
+        <div class="about-copy">
+          <!-- Replace this with your own story: background, what you enjoy, what you're looking for. -->
+          <p class="about-lead">I like the moment a messy table turns into a clear picture.</p>
+          <p>My projects so far cover retail sales, restaurant operations and project reporting. In each one I start with the decision the dashboard needs to support, then work back to the data, the measures and the charts.</p>
+          <p>I care about dashboards that a manager can read without a walkthrough.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contactTitle">
+      <div class="wrap contact-inner">
+        <h2 id="contactTitle">Have data that needs a clear view?</h2>
+        <p>Send me a message and tell me what decision you're trying to make.</p>
+        <ul class="contact-links">
+          <li><a href="mailto:eniola.olawoyemichael2@gmail.com">eniola.olawoyemichael2@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/eniola-michael" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/your-username" rel="noopener">GitHub</a></li>
+          <li><a href="tel:+2348145284751">08145284751</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year">2026</span> Michael Olawoye</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Dashboard preview">
+    <form method="dialog" class="lightbox-bar">
+      <p class="lightbox-title" id="lightboxTitle"></p>
+      <button class="lightbox-close" aria-label="Close preview">Close</button>
+    </form>
+    <img id="lightboxImg" src="" alt="">
+  </dialog>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
